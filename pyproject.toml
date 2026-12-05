@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deskmate-companion"
+version = "0.1.0"
+description = "A private, deterministic desktop companion for monitoring application usage."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6-Essentials>=6.6,<7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+build = ["pyinstaller>=6,<7"]
+
+[project.scripts]
+deskmate = "desktop_companion.app:main"
+
+[tool.setuptools.packages.find]
+include = ["desktop_companion*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
