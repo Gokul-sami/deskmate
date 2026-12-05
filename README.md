@@ -27,7 +27,7 @@ DeskMate stores executable names and, when browser integration is enabled, the a
 Windows 10/11 and Python 3.11 or newer are required for the MVP.
 
 ```powershell
-cd C:\Users\gokul\Documents\VScode\desktop_bot
+cd C:\path\to\deskmate
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e '.[dev]'
 .\.venv\Scripts\pythonw.exe run.py
@@ -91,7 +91,7 @@ Launch-at-login creates a per-user `HKCU\Software\Microsoft\Windows\CurrentVersi
 
 Firefox native messaging is registered by the development installer. Open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, and select:
 
-`C:\Users\gokul\Documents\VScode\desktop_bot\browser_extension\firefox\manifest.json`
+`C:\path\to\deskmate\browser_extension\firefox\manifest.json`
 
 For Chrome or Edge, open the browser extensions page, enable Developer Mode, choose **Load unpacked**, and select the corresponding folder under `dist\DeskMate\browser_extension`. Copy the resulting extension ID, then run:
 
