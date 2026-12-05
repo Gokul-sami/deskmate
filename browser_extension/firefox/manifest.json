@@ -1,0 +1,10 @@
+﻿{
+  "manifest_version": 3,
+  "name": "DeskMate Activity",
+  "version": "1.0.0",
+  "description": "Reports the active tab to the local DeskMate companion.",
+  "permissions": ["tabs", "nativeMessaging", "notifications"],
+  "background": {"scripts": ["background.js"]},
+  "browser_specific_settings": {"gecko": {"id": "activity@deskmate.local"}},
+  "icons": {"64": "icon.png"}
+}
